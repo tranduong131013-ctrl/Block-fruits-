@@ -1,0 +1,10 @@
+# Bản thiết kế (Blueprint) cho Render: tạo dịch vụ miễn phí chỉ bằng vài lần bấm.
+services:
+  - type: web
+    name: fruit-survivor
+    runtime: node
+    plan: free
+    region: singapore        # gần Việt Nam nhất; đổi thành oregon/frankfurt... nếu muốn
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz

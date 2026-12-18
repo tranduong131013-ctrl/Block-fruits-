@@ -1,0 +1,13 @@
+{
+  "name": "fruit-survivor-online",
+  "version": "1.1.0",
+  "description": "Fruit Survivor: game sinh tồn pixel chơi chung 2-4 người với 16 trái năng lực (có 4 trái biến hình), máy chủ Node.js không cần thư viện ngoài.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build_client.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
